@@ -1,0 +1,39 @@
+# ─────────────────────────────────────────────────────────────
+# OpsVanguard — Git Ignore Configuration
+# ─────────────────────────────────────────────────────────────
+
+# ── Environment Variables & Secrets ──────────────────────────
+# Protect sensitive credentials, API keys, and local configurations
+.env
+.env.example
+*.env
+
+# ── Python Caching & Bytecode ────────────────────────────────
+# Ignore compiled runtime files and cache directories
+__pycache__/
+*.py[cod]
+*.[po]
+*.pyd
+
+# ── Virtual Environments & Testing ───────────────────────────
+# Ignore local development environments and test caches
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── Database Artifacts ───────────────────────────────────────
+# Ignore local SQLite databases and data files to prevent data leaks
+database/infra_ledger.db
+*.db
+*.sqlite
+*.sqlite3
+
+# ── OS Generated Clutter ─────────────────────────────────────
+# Ignore system-specific metadata files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
