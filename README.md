@@ -480,6 +480,19 @@ opsVanguard/
 
 ---
 
+## 🌐 Live Deployment
+
+OpsVanguard uses a **fully decoupled architecture** — the AI-powered backend engine and the operator dashboard are deployed as independent services, communicating exclusively over REST APIs.
+
+| Service | Stack | Live URL |
+|---|---|---|
+| **Backend API Engine** | FastAPI + NVIDIA NIM + MongoDB | [opsvanguard.onrender.com/docs](https://opsvanguard.onrender.com/docs) |
+| **Production Dashboard** | Streamlit | [opsvanguard.streamlit.app](https://opsvanguard.streamlit.app) |
+
+> **💡 Architecture Note:** The Streamlit dashboard (`app.py`) is a stateless, read/write client that consumes the FastAPI REST API. Either service can be scaled, restarted, or redeployed independently without affecting the other. This separation ensures the critical incident pipeline is never coupled to the presentation layer.
+
+---
+
 <p align="center">
   <strong>Built with 🧠 by the OpsVanguard Team</strong><br/>
   <em>Powered by Antigravity SDK • NVIDIA NIM • MongoDB</em>
